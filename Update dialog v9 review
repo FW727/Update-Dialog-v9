@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "title": "New Update Available!",
+  "subtitle": "What's new in version 2.0.0:\n- Improved performance\n- New user interface\n- Bug fixes and stability enhancements",
+  "update_url": "https://example.com/download/app.apk",
+  "show_close_button": true,
+  "show_expandable_text": true,
+  "expandable_text": "This is the expanded text section providing additional details about the update. It can include more information about new features, improvements, or other relevant notes.",
+  "custom_app_name": "MyApp"
+}
